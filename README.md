@@ -2,6 +2,8 @@
 
 Write headings, lists, quotes, horizontal rules and code blocks inside Markdown table cells, and see them rendered in Live Preview and Reading view.
 
+![Screenshot](assets/screenshot.png)
+
 Obsidian renders table cells as inline-only Markdown, so a cell such as `* first<br>* second` shows the raw asterisks. This plugin re-renders those cells as full Markdown. The note source is never changed.
 
 - **Block syntax in cells**: headings (`#`), bullet and numbered lists (including nested ones), blockquotes (`>`), horizontal rules (`---`), fenced code blocks and `$$` math blocks.
