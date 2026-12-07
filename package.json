@@ -1,0 +1,13 @@
+{
+  "name": "table-cell-markdown",
+  "version": "0.1.0",
+  "description": "Render block-level Markdown inside table cells in Live Preview and Reading view.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "build": "node --check main.js",
+    "test": "node --check main.js && node --test test/"
+  },
+  "author": "Marshall",
+  "license": "MIT"
+}

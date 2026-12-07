@@ -1,0 +1,32 @@
+/* Cells re-rendered as full Markdown: keep native look, drop the outer block margins. */
+.tcm-host,
+.tcm-cell {
+  white-space: normal;
+}
+
+.tcm-cell > :first-child,
+.tcm-cell > :first-child > :first-child {
+  margin-top: 0;
+}
+
+.tcm-cell > :last-child,
+.tcm-cell > :last-child > :last-child {
+  margin-bottom: 0;
+}
+
+.tcm-cell p {
+  margin: 0.25em 0;
+}
+
+.tcm-cell :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0.5em 0 0.25em;
+}
+
+.tcm-cell :is(ul, ol) {
+  margin: 0.25em 0;
+  padding-inline-start: 1.4em;
+}
+
+.tcm-cell hr {
+  margin: 0.5em 0;
+}

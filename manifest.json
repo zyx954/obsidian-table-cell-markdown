@@ -1,0 +1,9 @@
+{
+  "id": "table-cell-markdown",
+  "name": "Table Cell Markdown",
+  "version": "0.1.0",
+  "minAppVersion": "1.13.7",
+  "description": "Render block-level Markdown (headings, lists, quotes, rules, code blocks) inside table cells, in both Live Preview and Reading view, so a cell supports the same syntax as the note around it.",
+  "author": "Marshall",
+  "isDesktopOnly": false
+}
